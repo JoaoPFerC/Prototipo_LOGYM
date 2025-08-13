@@ -13,30 +13,30 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="bg-blue-600 text-white p-4">
+    <nav className="bg-blue-900 text-white p-4 font-sans">
       <div className="container mx-auto flex justify-between items-center">
-        <Link to="/" className="text-2xl font-bold">Logym</Link>
+        <Link to="/" className="text-2xl font-bold">LOGYM</Link>
         
-        <div className="flex items-center space-x-4">
-          <Link to="/" className="hover:text-blue-200">Início</Link>
-          <Link to="/search" className="hover:text-blue-200">Buscar</Link>
+        <div className="flex items-center space-x-6">
+          <Link to="/" className="text-white uppercase hover:text-gray-300 transition-colors">INÍCIO</Link>
+          <Link to="/search" className="text-white uppercase hover:text-gray-300 transition-colors">BUSCAR</Link>
           
           {user ? (
             <div className="flex items-center space-x-4">
               {isAdmin && (
-                <Link to="/admin" className="hover:text-blue-200">Admin</Link>
+                <Link to="/admin" className="text-white uppercase hover:text-gray-300 transition-colors">ADMIN</Link>
               )}
               <div className="flex items-center space-x-2">
                 <FiUser />
                 <span>{user.name}</span>
               </div>
-              <button onClick={handleLogout} className="flex items-center space-x-1 hover:text-blue-200">
+              <button onClick={handleLogout} className="flex items-center space-x-1 text-white uppercase hover:text-gray-300 transition-colors">
                 <FiLogOut />
-                <span>Sair</span>
+                <span>SAIR</span>
               </button>
             </div>
           ) : (
-            <Link to="/auth" className="hover:text-blue-200">Login</Link>
+            <Link to="/auth" className="text-white uppercase hover:text-gray-300 transition-colors">LOGIN</Link>
           )}
         </div>
       </div>
